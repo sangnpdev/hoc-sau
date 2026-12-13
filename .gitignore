@@ -221,3 +221,5 @@ __marimo__/
 
 _docx_render/
 tmp/
+
+*.zip
